@@ -1,12 +1,11 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/syahmuhamadrizky/dapoy-bos-release/main/logo.png" alt="DAPOY BOS Logo" width="150" />
-
+  <img src="https://raw.githubusercontent.com/syahmuhamadrizky/dapoy-bos/main/public/logo.png" alt="DAPOY BOS Logo" width="150" />
   
-  # DAPOY BOS
+  # 🚀 DAPOY BOS
   **Asisten Virtual Terbaik untuk Bendahara Sekolah!**  
   *Sistem Informasi Rekapitulasi & Pelaporan Database ARKAS Berbasis Web Portable.*
   
-  [![Version](https://img.shields.io/badge/version-2.0.20-blue.svg)](https://github.com/syahmuhamadrizky/dapoy-bos-release/releases)
+  [![Version](https://img.shields.io/badge/version-2.1.0-blue.svg)](https://github.com/syahmuhamadrizky/dapoy-bos-release/releases)
   [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)](#)
   <br><br>
   <a href="https://github.com/syahmuhamadrizky/dapoy-bos-release/releases">
@@ -25,7 +24,7 @@ Unduh bundle aplikasi **DAPOY BOS Portable** versi terbaru siap pakai (tanpa ins
 
 ## 📌 Apa itu DAPOY BOS?
 
-**DAPOY BOS** adalah aplikasi *portable* tanpa instalasi rumit yang dirancang khusus untuk mempermudah pekerjaan Bendahara BOS. Aplikasi ini secara otomatis membaca dan mendekripsi database ARKAS kemudian menyajikannya dalam dashboard yang rapi, lengkap dengan fitur klasifikasi belanja, pencatatan mutasi barang keluar (stockout), formulir monitoring BOS, pencetakan dokumen resmi (BAST, SPJ), dan ekspor data ke Excel/PDF.
+**DAPOY BOS** adalah aplikasi *portable* tanpa instalasi rumit yang dirancang khusus untuk mempermudah pekerjaan Bendahara BOS. Aplikasi ini secara otomatis membaca dan mendekripsi database ARKAS kemudian menyajikannya dalam dashboard yang rapi, lengkap dengan fitur klasifikasi belanja, pencatatan mutasi barang keluar (stockout), formulir monitoring BOS, pencetakan dokumen resmi (BAST, SPJ), otomatisasi unduh berkas SIPLAH, dan ekspor data ke Excel/PDF.
 
 Ucapkan selamat tinggal pada rekapitulasi BKU manual yang melelahkan! 👋📊
 
@@ -35,14 +34,22 @@ Ucapkan selamat tinggal pada rekapitulasi BKU manual yang melelahkan! 👋📊
 
 Dapoy BOS dilengkapi dengan berbagai fitur otomatisasi pelaporan yang akan menghemat waktu Anda berjam-jam:
 
-### 📊 1. Dashboard Real-Time & 8 Standar Nasional Pendidikan (SNP)
+### 🛍️ 1. Pusat Berkas SIPLAH (Auto-Downloader & SPJ SIPLAH)
+Otomatisasi pengunduhan dan penyusunan berkas SPJ SIPLAH Toko Ladang:
+- **Sinkronisasi BKU ARKAS & SIPLAH:** Pencocokan otomatis (*auto-matching*) nomor pesanan/PO dengan Buku Kas Umum ARKAS berdasarkan Nomor BNU, tanggal, nama toko, dan nominal belanja.
+- **Auto-Download 8 Berkas SPJ Lengkap:** Unduh 8 paket dokumen resmi (Dokumen Hasil Negosiasi / Keterangan Tanpa Nego, Surat Pesanan, BAST, Gambar BAST Multi-Halaman A4 Presisi, Surat Hasil Pemeriksaan, Proforma Invoice, Invoice, dan Kuitansi).
+- **Generator 2FA Authenticator & Login Otomatis:** Dilengkapi scanner QR Code dan generator TOTP 2FA terintegrasi untuk login SIPLAH tanpa repot.
+- **Ekspor Rekapitulasi SIPLAH ke Excel:** Hasilkan file `.xlsx` rapi pemetaan transaksi SIPLAH vs data riil pencatatan belanja ARKAS.
+- **Bulk & Single ZIP Downloader:** Unduh berkas per pesanan atau seluruh transaksi sekaligus dalam format ZIP perawan.
+
+### 📊 2. Dashboard Real-Time & 8 Standar Nasional Pendidikan (SNP)
 Pantau kondisi keuangan sekolah dalam satu layar interaktif:
 - **Ringkasan Utama:** Pagu Anggaran (RAPBS), Realisasi Belanja (BKU), dan Sisa Saldo (Bank & Tunai).
 - **Rekapitulasi 8 Standar Nasional Pendidikan (SNP / BOSP):** 8 Mini Cards + Tabel Rincian Lengkap Pagu Anggaran, Porsi (%), Realisasi Belanja, Sisa Anggaran, dan Progress Bar Penyerapan per Standar Pendidikan.
 - **Diagram Donat Serapan Kategori Belanja:** Perbandingan proporsi Anggaran vs Realisasi untuk Honorarium & Jasa, Pemeliharaan, Belanja Modal, dan Aset Tetap Lainnya.
 - **Grafik Operasional:** Pemantauan pengeluaran bulanan Listrik, PDAM/Air, dan Pengeluaran Rutin lainnya.
 
-### 📦 2. Manajemen Persediaan & Mutasi Keluar (Stockout)
+### 📦 3. Manajemen Persediaan & Mutasi Keluar (Stockout)
 Pengelolaan barang habis pakai sekolah yang terintegrasi penuh:
 - **Barang Persediaan & Inventaris:** Rekapitulasi barang masuk, pemilahan barang habis pakai vs inventaris/aset.
 - **Mutasi Keluar (Stockout):** Pencatatan penyerahan barang kepada guru/pegawai secara real-time dengan filter pencarian instan dan validasi kuantitas stok otomatis.
@@ -50,13 +57,13 @@ Pengelolaan barang habis pakai sekolah yang terintegrasi penuh:
 - **Cetak BAST Serah Terima Barang:** Cetak Berita Acara Serah Terima Pengeluaran Barang ukuran F4 resmi standar KOP BKU tanpa nominal harga.
 - **Buku Mutasi Persediaan:** Pemotongan stok otomatis dari transaksi mutasi keluar langsung ke kartu stok buku mutasi.
 
-### 📋 3. Instrumen Monitoring Laporan BOS Komprehensif
+### 📋 4. Instrumen Monitoring Laporan BOS Komprehensif
 Formulir evaluasi dan monitoring pertanggungjawaban dana BOS:
 - **Pilihan Periode Fleksibel:** Triwulan (TW 1 s.d 4), Semester (Semester 1 & 2), Bulanan (12 Bulan), dan Tahunan (1 Tahun Penuh).
 - **Identitas Responden & Petugas:** Input otomatis data sekolah, Kepala Sekolah, dan Tim Monitoring.
 - **Cetak PDF Resmi Ukuran F4/Folio:** Format presisi sesuai instrumen pengawas dengan kolom nominal rapi dan area tanda tangan yang proporsional.
 
-### 🗂️ 4. Klasifikasi BKU Otomatis (Auto-Rekap)
+### 🗂️ 5. Klasifikasi BKU Otomatis (Auto-Rekap)
 Data Buku Kas Umum (BKU) dari ARKAS otomatis dipilah menjadi kategori spesifik:
 - 📦 **Barang Persediaan & Inventaris:** Rekap mutasi barang habis pakai dan barang inventaris.
 - 🏢 **Barang Modal & Aset:** Filter otomatis untuk Peralatan/Mesin & Aset Tetap Lainnya.
@@ -67,26 +74,26 @@ Data Buku Kas Umum (BKU) dari ARKAS otomatis dipilah menjadi kategori spesifik:
 - ⚡ **Daya & Jasa:** Rekapitulasi khusus untuk tagihan Listrik, PDAM, Internet, dan Telepon.
 - 🍱 **Makan Minum / Konsumsi:** Filter khusus pengeluaran konsumsi rapat dan kegiatan sekolah.
 
-### 🖨️ 5. Fitur Cetak & Pelaporan Terlengkap
+### 🖨️ 6. Fitur Cetak & Pelaporan Terlengkap
 Urusan mencetak dokumen pendukung kini semudah klik tombol:
 - **Cetak BAST Instan:** Hasilkan Berita Acara Serah Terima langsung dari rincian transaksi belanja persediaan/modal.
 - **Cetak SPJ Honorarium:** Buat kuitansi dan SPJ honor secara otomatis dari data BKU.
 - **Cetak Administrasi Lainnya:** Cetak Buku Mutasi Persediaan, Kartu Pemeliharaan, Absensi Ekskul, Surat Tugas, dan SPJ Perjadin.
 
-### 🔄 6. 1-Click Auto-Updater & Zero Data Loss
+### 🔄 7. 1-Click Auto-Updater & Zero Data Loss
 - **Pembaruan Otomatis 1-Klik:** Terintegrasi langsung dengan GitHub Releases disertai SSE live progress streaming.
 - **Proteksi Zero Data Loss:** Database lokal (`dapoy.db`), file pengaturan (`settings.json`), dan lisensi pengguna dijamin 100% aman dan tidak akan terhapus/tertimpa saat proses update.
 
-### 📥 7. Pusat Download (Bulk Print Massal)
+### 📥 8. Pusat Download (Bulk Print Massal)
 Fitur *magic* andalan Dapoy BOS! Butuh cetak BAST atau SPJ Honor untuk **satu bulan penuh**? Gunakan menu Pusat Download, pilih bulan, dan sistem akan meng-generate seluruh dokumen secara massal dalam hitungan detik!
 
-### ⚙️ 8. Dokumen Resmi Kustom (Pengaturan BAST)
+### ⚙️ 9. Dokumen Resmi Kustom (Pengaturan BAST)
 Setiap dokumen yang dicetak dijamin resmi dan siap diarsipkan karena *template*-nya dapat Anda sesuaikan sendiri:
 - Upload Logo Pemerintah Daerah & Logo Sekolah.
 - Sesuaikan teks Kop Surat, Alamat, Kecamatan, Email, dan Telepon.
 - Atur Nama & NIP Kepala Sekolah, Bendahara, dan Pengurus Sarpras.
 
-### 💾 9. Ekspor Data Fleksibel
+### 💾 10. Ekspor Data Fleksibel
 Semua tabel rekapitulasi dilengkapi dengan fitur pencarian cepat, filter rentang bulan, pengaturan format tanggal, dan tombol **Export** ke:
 - **Excel (.xlsx)** untuk diolah kembali (format tabel rapi).
 - **PDF** untuk dokumen yang siap diprint.
@@ -116,6 +123,7 @@ Aplikasi ini **100% Portable**. Tidak perlu instalasi XAMPP, database server, at
 
 - 🏠 **Dashboard**: Ringkasan performa keuangan sekolah, 8 Standar Nasional Pendidikan (SNP), grafik bulanan, dan serapan belanja.
 - 📘 **Buku Kas Umum (BKU)**: Pusat data seluruh transaksi keuangan dengan filter tanggal, pencarian, dan opsi *toggle* pajak (PPN/PPh).
+- 🛍️ **Berkas SIPLAH**: Pusat otomatisasi unduh 8 berkas SPJ SIPLAH Toko Ladang, integrasi 2FA, pencocokan BNU BKU ARKAS, dan ekspor rekapitulasi Excel.
 - 📊 **Rekapitulasi**: Menu pemecah transaksi ke berbagai pos (Persediaan, Modal, Pemeliharaan, Profesi, Lomba, Daya & Jasa, Makan Minum, dan Honor).
 - 📦 **Persediaan**: Menu khusus manajemen barang (Barang Persediaan, Mutasi Keluar / Stockout, dan Buku Mutasi Persediaan).
 - 📋 **Blanko Monitoring**: Formulir interaktif & Cetak PDF Instrumen Monitoring Laporan BOS (Triwulan, Semester, Bulanan, Tahunan).
